@@ -11,13 +11,14 @@
       "sha256": "4117c1a5f55acf9e55b9f10e57c05928c1a2698470abe0f49efe68181d7bce68",
       "required": true
     },
-    {
-      "path": "mods/LuneryaAdmin-1.21.1-3.4.1-live-catalog-test.jar",
-      "url": "https://github.com/AaWell59220/Lunerya-Updates/releases/download/lunerya-1.0.60-mods/LuneryaAdmin-1.21.1-3.4.1-live-catalog-test-d33e6fd700de.jar",
-      "size": 286842449,
-      "sha256": "d33e6fd700de2efe7bd7e60d6f75f15ff15ec1e1197262a574a15df3c39e8c07",
-      "required": true
-    },
+    
+{
+  "path": "mods/LuneryaAdmin-1.21.1-3.4.4-voyage-atlas-test.jar",
+  "url": "https://github.com/AaWell59220/Lunerya-Updates/releases/download/lunerya-launcher-v1.0.42-assets/LuneryaAdmin-1.21.1-3.4.4-voyage-atlas-test.jar",
+  "size": 296030422,
+  "sha256": "dda6fbf9db8908b16241f0b051f539ec9d0eb8f83518df290dc90cbafcfdb88d",
+  "required": true
+},
     {
       "path": "mods/luneryacrates-0.3.4.jar",
       "url": "https://raw.githubusercontent.com/AaWell59220/Lunerya-Updates/gh-pages/files/mods/luneryacrates-0.3.4.jar",
